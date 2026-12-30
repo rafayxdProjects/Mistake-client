@@ -13,7 +13,7 @@ public class KeyPearlModule extends Module {
     private final Setting<Boolean> inventory = bool("Inventory", false);
 
     public KeyPearlModule() {
-        super("KeyPearl", "Throws a pearl when enabled.", Category.COMBAT);
+        super("VoidSnap", "Throws a pearl when enabled.", Category.COMBAT);
     }
 
     @Override
